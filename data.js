@@ -76,7 +76,7 @@ const EVENTS = [
   cls("intervention", "2026-10-28", "10:00", "12:50", "KB132", "Week 8 · Behavioural therapy I"),
   cls("intervention", "2026-11-04", "10:00", "12:50", "KB132", "Week 9 · Behavioural therapy II"),
   cls("intervention", "2026-11-11", "10:00", "12:50", "KB132", "Week 10 · Behavioural therapy III; preparation for presentation"),
-  cls("intervention", "2026-12-08", "10:00", "12:50", "KB132", "Week 11 · Presentation (Tue AM)"),
+  cls("intervention", "2026-12-08", "14:00", "16:50", "KB132", "Week 11 · Presentation", "Moved from Tuesday morning to 14:00–16:50."),
   cls("intervention", "2026-12-09", "10:00", "12:50", "KB132", "Week 12 · Presentation"),
 
   asg("intervention", "2026-09-08", "14:00", "Assignment 1 · Weekly question (Week 2)", "Moodle forum", "Post ≥1 question (or a response) related to this week’s readings. Max 100 words."),
@@ -90,7 +90,7 @@ const EVENTS = [
   asg("intervention", "2026-11-10", "14:00", "Assignment 1 · Weekly question (Week 10)", "Moodle forum", "Due the day before class, 2:00 p.m."),
   asg("intervention", "2026-11-18", "23:55", "Assignment 2 · Analysis of a therapy session", "Moodle", "1,500–1,800 words. Watch the Sophia school-based humanistic counselling video, then discuss challenges, person-centred techniques, and merits/weaknesses of the approach."),
   asg("intervention", "2026-11-27", "23:59", "Assignment 3 · Programme summary (for classmates)", "In class / Moodle", "Prepare a behaviour-modification programme summary for distribution before the Dec 8–9 presentations."),
-  asg("intervention", "2026-12-11", "23:55", "Assignment 3 · Behaviour modification programme report", "Moodle", "Max ~10 pages excluding appendices. Presentations are 8–9 Dec."),
+  asg("intervention", "2026-12-11", "23:55", "Assignment 3 · Behaviour modification programme report", "Moodle", "Max ~10 pages excluding appendices. Presentations are 8 Dec 14:00–16:50 and 9 Dec morning."),
 
   cls("sen", "2026-09-02", "14:00", "16:50", "KKLG101, KK Leung Building", "Week 1 · Orientation and basic concepts"),
   cls("sen", "2026-09-09", "14:00", "16:50", "KKLG101, KK Leung Building", "Week 2 · Inclusive education; early identification and intervention"),
@@ -232,6 +232,12 @@ const EVENTS = [
   cls("group", "2026-12-01", "15:15", "16:45", "天水圍小學", "自我管理小達人小組", "15:00 到校接學生。"),
   cls("group", "2026-12-08", "15:15", "16:45", "天水圍小學", "自我管理小達人小組", "15:00 到校接學生。"),
   cls("group", "2026-12-15", "15:15", "16:45", "天水圍小學", "自我管理小達人小組", "15:00 到校接學生。"),
+
+  cls("personal", "2026-12-08", "10:00", "12:00", "CPD-3.01, HKU", "HK-CHILD Day 1 · Morning", "Wave 3 child assessment training. Welcome and project overview (Prof. Ming Wen); child development opening talk (Prof. Kathy Shum); test security and confidentiality; practical skills (Prof. Cynthia Leung). Afternoon session not attended."),
+  cls("personal", "2026-12-10", "10:00", "12:00", "CPD-3.04, HKU", "HK-CHILD Day 2 · Morning", "Cognition (Prof. Cynthia Leung, 60 min). Literacy and numeracy (Dr. Jacqueline Tang, 60 min)."),
+  cls("personal", "2026-12-10", "13:30", "17:00", "CPD-3.04, HKU", "HK-CHILD Day 2 · Afternoon", "PPVT-4 (Prof. Cynthia Leung, 60 min). Q&A and practice (150 min) in 3 stations: cognition, literacy and numeracy, PPVT. May extend to 6pm."),
+  cls("personal", "2026-12-11", "10:00", "12:00", "Function Room, 11/F, JC Tower, HKU", "HK-CHILD Day 3 · Morning", "Practical skills (Dr. Jacqueline Tang, 45 min): school-visit do’s and don’ts (manners, clothes, behavioural techniques, food allergy, mobile phone). Then practice (75–90 min)."),
+  cls("personal", "2026-12-11", "13:30", "18:00", "Function Room, 11/F, JC Tower, HKU", "HK-CHILD Day 3 · End-of-training assessment", "1:30–6pm, about 270 min; may extend to 7pm. Five booths: cognition, PPVT, literacy and numeracy, fine motor, gross motor."),
 ];
 
 function cls(course, date, start, end, location, title, notes) {
