@@ -233,6 +233,7 @@ const EVENTS = [
   cls("group", "2026-12-08", "15:15", "16:45", "天水圍小學", "自我管理小達人小組", "15:00 到校接學生。"),
   cls("group", "2026-12-15", "15:15", "16:45", "天水圍小學", "自我管理小達人小組", "15:00 到校接學生。"),
 
+  cls("personal", "2026-12-07", "15:00", null, "Zoom", "Community project Zoom meeting", ""),
   cls("personal", "2026-12-08", "10:00", "12:00", "CPD-3.01, HKU", "HK-CHILD Day 1 · Morning", "Wave 3 child assessment training. Welcome and project overview (Prof. Ming Wen); child development opening talk (Prof. Kathy Shum); test security and confidentiality; practical skills (Prof. Cynthia Leung). Afternoon session not attended."),
   cls("personal", "2026-12-10", "10:00", "12:00", "CPD-3.04, HKU", "HK-CHILD Day 2 · Morning", "Cognition (Prof. Cynthia Leung, 60 min). Literacy and numeracy (Dr. Jacqueline Tang, 60 min)."),
   cls("personal", "2026-12-10", "13:30", "17:00", "CPD-3.04, HKU", "HK-CHILD Day 2 · Afternoon", "PPVT-4 (Prof. Cynthia Leung, 60 min). Q&A and practice (150 min) in 3 stations: cognition, literacy and numeracy, PPVT. May extend to 6pm."),
