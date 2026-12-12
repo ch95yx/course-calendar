@@ -241,6 +241,7 @@ const EVENTS = [
   cls("personal", "2026-12-10", "13:30", "17:00", "CPD-3.04, HKU", "HK-CHILD Day 2 · Afternoon", "PPVT-4 (Prof. Cynthia Leung, 60 min). Q&A and practice (150 min) in 3 stations: cognition, literacy and numeracy, PPVT. May extend to 6pm."),
   cls("personal", "2026-12-11", "10:00", "12:00", "Function Room, 11/F, JC Tower, HKU", "HK-CHILD Day 3 · Morning", "Practical skills (Dr. Jacqueline Tang, 45 min): school-visit do’s and don’ts (manners, clothes, behavioural techniques, food allergy, mobile phone). Then practice (75–90 min)."),
   cls("personal", "2026-12-11", "13:30", "18:00", "Function Room, 11/F, JC Tower, HKU", "HK-CHILD Day 3 · End-of-training assessment", "1:30–6pm, about 270 min; may extend to 7pm. Five booths: cognition, PPVT, literacy and numeracy, fine motor, gross motor."),
+  cls("personal", "2027-01-06", "08:00", "14:30", "香港仔", "精神健康活動", ""),
 ];
 
 function cls(course, date, start, end, location, title, notes) {
