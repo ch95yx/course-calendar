@@ -184,6 +184,7 @@ const EVENTS = [
   cls("skills", "2026-11-12", "11:30", null, "4.38", "PSU case intake", ""),
   cls("skills", "2026-12-05", "14:30", null, "PSU", "PSU case · WISC-IV(HK)", ""),
   cls("skills", "2026-12-10", "17:00", null, "PSU", "PSU intake observe", ""),
+  cls("skills", "2026-12-18", "09:30", "12:30", "4.39", "PSU Assessment Practice", ""),
   cls("skills", "2026-11-13", "10:00", "12:50", "CPD 3.28 (breakout 4.36–4.41)", "Workshop 8 · Micro skills: take two for counselling", "Kathy S. & course instructors. Counts toward the 30% workshop participation mark."),
 
   asg("skills", "2026-10-09", "23:59", "WISC-IV (HK) protocol 1 of 4", "Submit to Kathy Wong", "Protocols are due 2 weeks after practice. Clear documentation and accurate scoring. One WISC case also needs an observer checklist."),
@@ -205,6 +206,7 @@ const EVENTS = [
   asg("skills2", "2026-12-11", "23:59", "HKT-JS(II) protocol", "Submit to Dr. Kitty Yeung", "Due 2 weeks after the 20 Nov practice."),
   asg("skills2", "2027-05-09", "23:59", "SK-II learning portfolio", "Submit to Dr. Melody Xu", "~1,500 words. 20% of the course."),
   cls("skills2", "2026-12-12", "09:00", "10:00", "Zoom", "Mentorship Zoom", ""),
+  cls("skills2", "2026-12-17", "11:00", null, "Zoom", "Mentorship Zoom", ""),
   cls("skills2", "2027-02-19", "10:00", "12:50", "CPD3.04 and 7 PSU rooms", "SK-II · Group intervention in schools", "Intervention skills workshop 2."),
   cls("skills2", "2027-02-25", null, null, "TBC", "SK-II · Caritas Centre visit", "Outline: 25 or 26 Feb 2027. Venue TBC."),
   cls("skills2", "2027-03-05", "10:00", "12:50", "Function Room or G.02 (to be reserved)", "SK-II · Mindfulness", "Experiential learning. Dr Melody Xu."),
