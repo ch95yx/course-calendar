@@ -1,4 +1,4 @@
-const CACHE_NAME = "ep-calendar-v36";
+const CACHE_NAME = "ep-calendar-v37";
 const PRECACHE = [
   "./",
   "./index.html",

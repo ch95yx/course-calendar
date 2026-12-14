@@ -33,6 +33,9 @@
   --pink-class: #9d174d;
   --pink-asg: #f9a8d4;
   --pink-soft: #fdf2f8;
+  --indigo-class: #3730a3;
+  --indigo-asg: #a5b4fc;
+  --indigo-soft: #eef2ff;
 }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -237,6 +240,7 @@ button.active, .chip.active {
 .due-item.slate { border-left-color: var(--slate-asg); }
 .due-item.orange { border-left-color: var(--orange-asg); }
 .due-item.pink { border-left-color: var(--pink-asg); }
+.due-item.indigo { border-left-color: var(--indigo-asg); }
 .due-item.soon { background: #fff7ed; }
 .due-course {
   grid-column: 1 / -1;
@@ -369,6 +373,9 @@ button.active, .chip.active {
 .pill.class.pink { background: var(--pink-class); }
 .pill.assignment.pink { background: var(--pink-asg); color: #831843; }
 .pill.break.pink { background: var(--pink-soft); color: var(--pink-class); border: 1px dashed var(--pink-asg); }
+.pill.class.indigo { background: var(--indigo-class); }
+.pill.assignment.indigo { background: var(--indigo-asg); color: #312e81; }
+.pill.break.indigo { background: var(--indigo-soft); color: var(--indigo-class); border: 1px dashed var(--indigo-asg); }
 .more {
   font-family: "Avenir Next", "Segoe UI", sans-serif;
   font-size: 11px;
@@ -416,6 +423,9 @@ button.active, .chip.active {
 .dot.class.pink { background: var(--pink-class); }
 .dot.assignment.pink { background: var(--pink-asg); }
 .dot.break.pink { background: var(--pink-asg); opacity: 0.45; }
+.dot.class.indigo { background: var(--indigo-class); }
+.dot.assignment.indigo { background: var(--indigo-asg); }
+.dot.break.indigo { background: var(--indigo-asg); opacity: 0.45; }
 
 .ios-install {
   font-family: -apple-system, "Avenir Next", sans-serif;
@@ -464,6 +474,8 @@ button.active, .chip.active {
 .card.orange.assignment { border-left-color: var(--orange-asg); background: #fffaf5; }
 .card.pink.class, .card.pink.break { border-left-color: var(--pink-class); background: var(--pink-soft); }
 .card.pink.assignment { border-left-color: var(--pink-asg); background: #fff7fb; }
+.card.indigo.class, .card.indigo.break { border-left-color: var(--indigo-class); background: var(--indigo-soft); }
+.card.indigo.assignment { border-left-color: var(--indigo-asg); background: #f5f7ff; }
 .tag {
   font-family: "Avenir Next", "Segoe UI", sans-serif;
   font-size: 10px;
