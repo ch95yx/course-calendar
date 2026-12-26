@@ -246,7 +246,7 @@ const EVENTS = [
   cls("placement", "2026-12-23", "10:00", null, "石硤尾", "Community project", ""),
   asg("placement", "2027-01-12", "12:00", "Community project · Session 5–6 plan and materials", "", "Submit before 12:00 noon, the day before the 13 Jan session."),
   cls("placement", "2027-01-13", "10:00", null, "", "Community project · Session 5–6 (Plan + Materials)", ""),
-  cls("placement", "2027-01-14", null, null, "聖公會李兆強小學", "Mentorship · Bryan", ""),
+  cls("placement", "2027-01-14", "13:30", null, "聖公會李兆強小學", "Mentorship · Bryan", ""),
   cls("placement", "2027-01-19", "15:50", "16:50", "加拿大神召會嘉智中學", "Community project", "Tuesday session."),
   cls("placement", "2027-01-21", "09:00", null, "Cornwall School, Kowloon Tong", "Mentorship · Jojo", ""),
   cls("placement", "2027-01-22", null, null, "", "Mentorship · Bryan", ""),
